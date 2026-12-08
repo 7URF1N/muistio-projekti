@@ -2,7 +2,6 @@ from pathlib import Path
 import secrets
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-# Local lab only. Never deploy this deliberately vulnerable application.
 key_file = BASE_DIR / '.lab-secret'
 if not key_file.exists():
     key_file.write_text(secrets.token_urlsafe(48), encoding='utf-8')

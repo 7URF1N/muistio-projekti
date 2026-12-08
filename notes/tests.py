@@ -5,7 +5,6 @@ from django.test import TestCase
 from django.urls import reverse
 from .models import Note, SecurityPhrase
 
-# Set EXPECT_FIXED=1 only after enabling all five commented fixes.
 FIXED = os.environ.get('EXPECT_FIXED') == '1'
 
 class LabTests(TestCase):

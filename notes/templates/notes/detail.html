@@ -1,0 +1,2 @@
+{% extends 'notes/base.html' %}
+{% block content %}<h1>{{ note.title }}</h1><p>Owner: {{ note.owner.username }} · {% if note.shared %}Shared{% else %}Private{% endif %}</p><div class="note-body">{{ body }}</div><p><a href="{% url 'home' %}">Back to notes</a></p>{% endblock %}
